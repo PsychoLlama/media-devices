@@ -25,7 +25,7 @@ importers:
         version: 31.0.1
       keep-a-changelog:
         specifier: ^3.0.0
-        version: 3.2.0
+        version: 3.3.0
       prettier:
         specifier: 3.10.2
         version: 3.10.2
@@ -754,9 +754,9 @@ packages:
     resolution: {integrity: sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA==}
     engines: {node: '>=0.8.19'}
 
-  ini@6.0.0:
-    resolution: {integrity: sha512-IBTdIkzZNOpqm7q3dRqJvMaldXjDHWkEDfrwGEQTs5eaQMWV+djAhR+wahyNNMAa+qpbDUhBMVt4ZKNwpPm7xQ==}
-    engines: {node: ^20.17.0 || >=22.9.0}
+  ini@7.0.0:
+    resolution: {integrity: sha512-ifK0CgjALofS5bkrcTy4RaQ9Vx2Knf/eLeIO+NaswQEpH1UblrtTSCIvN71qQDMq0PeQ/SSPojvEJp9vvvfr+w==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   is-alphabetical@2.0.1:
     resolution: {integrity: sha512-FWyyY60MeTNyeSRpkM2Iry0G9hpr7/9kD40mD/cGQEuilcZYS4okz8SN2Q6rLCJ8gbCt6fN+rC+6tMGS99LaxQ==}
@@ -796,8 +796,8 @@ packages:
   json-stable-stringify-without-jsonify@1.0.1:
     resolution: {integrity: sha512-Bdboy+l7tA3OGW6FjyFHWkP5LuByj1Tk33Ljyq0axyzdk9//JSi2u3fP1QSmd1KNwq6VOKYGlAu87CisVir6Pw==}
 
-  keep-a-changelog@3.2.0:
-    resolution: {integrity: sha512-cIaGe9+A6rzZC3jWxDxBbXA3u1/3xS/eJBNDBDDoZcrRrI3hoH2B+7K5UaA0v90rT4R6DanqhUYKFQiJG2APbg==}
+  keep-a-changelog@3.3.0:
+    resolution: {integrity: sha512-GR8AEhmmiMgNIUqA8KOqGhTgt1vhoo3Go2yG3/ZC6CKIadyPu1Z6LHpDcujRBUFlZLtE5L2qDMWqlyMJzv1ugw==}
     hasBin: true
 
   keyv@5.6.0:
@@ -934,6 +934,11 @@ packages:
 
   semver@7.8.5:
     resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1801,7 +1806,7 @@ snapshots:
 
   imurmurhash@0.1.4: {}
 
-  ini@6.0.0: {}
+  ini@7.0.0: {}
 
   is-alphabetical@2.0.1: {}
 
@@ -1849,10 +1854,10 @@ snapshots:
 
   json-stable-stringify-without-jsonify@1.0.1: {}
 
-  keep-a-changelog@3.2.0:
+  keep-a-changelog@3.3.0:
     dependencies:
-      ini: 6.0.0
-      semver: 7.8.5
+      ini: 7.0.0
+      semver: 7.8.6
 
   keyv@5.6.0:
     dependencies:
@@ -2007,6 +2012,8 @@ snapshots:
       xmlchars: 2.2.0
 
   semver@7.8.5: {}
+
+  semver@7.8.6: {}
 
   shebang-command@2.0.0:
     dependencies:
