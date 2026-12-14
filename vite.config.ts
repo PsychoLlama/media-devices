@@ -10,11 +10,11 @@ export default defineConfig({
   ],
   build: {
     lib: {
-      entry: path.join(__dirname, './src/index.ts'),
+      entry: path.join(import.meta.dirname, './src/index.ts'),
       name: 'media-devices',
       fileName: 'media-devices',
     },
-    rollupOptions: {
+    rolldownOptions: {
       output: {
         exports: 'named',
       },
