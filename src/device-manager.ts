@@ -166,13 +166,13 @@ export default class DeviceManager {
       ...updates,
 
       // A device was just removed.
-      ...removals.map((device) => {
-        return { type: OperationType.Remove, device } as DeviceRemoveEvent;
+      ...removals.map((device): DeviceRemoveEvent => {
+        return { type: OperationType.Remove, device };
       }),
 
       // A device was just plugged in.
-      ...additions.map((device) => {
-        return { type: OperationType.Add, device } as DeviceAddEvent;
+      ...additions.map((device): DeviceAddEvent => {
+        return { type: OperationType.Add, device };
       }),
     ];
   }
