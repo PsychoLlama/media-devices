@@ -1,12 +1,13 @@
 /* istanbul ignore file */
 import EventEmitter from 'events';
+import type { Mock } from 'vitest';
 
 export class MockMediaDeviceInfo implements MediaDeviceInfo {
   deviceId = 'mock-device-id';
   groupId = 'mock-group-id';
   kind = 'audioinput' as const;
   label = '';
-  toJSON() {
+  toJSON(): this {
     return this;
   }
 }
@@ -14,20 +15,22 @@ export class MockMediaDeviceInfo implements MediaDeviceInfo {
 // TODO: Use `EventTarget` instead of `EventEmitter`.
 export class MockMediaDevices extends EventEmitter implements MediaDevices {
   // --- incomplete stubs ---
-  dispatchEvent = vi.fn();
+  dispatchEvent: Mock = vi.fn();
   ondevicechange = null;
-  getUserMedia = vi.fn();
-  getDisplayMedia = vi.fn();
-  getSupportedConstraints = vi.fn();
+  getUserMedia: Mock = vi.fn();
+  getDisplayMedia: Mock = vi.fn();
+  getSupportedConstraints: Mock = vi.fn();
 
   // --- complete stubs ---
-  enumerateDevices = vi.fn().mockResolvedValue([]);
+  enumerateDevices: Mock = vi.fn().mockResolvedValue([]);
 
-  addEventListener(...args: Parameters<EventEmitter['addListener']>) {
+  addEventListener(...args: Parameters<EventEmitter['addListener']>): this {
     return super.addListener(...args);
   }
 
-  removeEventListener(...args: Parameters<EventEmitter['removeListener']>) {
+  removeEventListener(
+    ...args: Parameters<EventEmitter['removeListener']>
+  ): this {
     return super.removeListener(...args);
   }
 }

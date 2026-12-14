@@ -3,11 +3,11 @@
  * insecure sites and private contexts. This is often reflected by removing
  * the `mediaDevices` API entirely.
  */
-export function supportsMediaDevices() {
+export function supportsMediaDevices(): boolean {
   return typeof navigator !== 'undefined' && !!navigator.mediaDevices;
 }
 
-export function getMediaDevicesApi() {
+export function getMediaDevicesApi(): MediaDevices {
   if (!supportsMediaDevices()) {
     throw new Error(`The media devices API isn't supported here.`);
   }

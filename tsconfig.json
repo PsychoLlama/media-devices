@@ -12,6 +12,8 @@
     "isolatedModules": true,
     "esModuleInterop": true,
     "noEmit": true,
+    "declaration": true,
+    "isolatedDeclarations": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "noImplicitReturns": true,
