@@ -60,9 +60,6 @@
     "vitest": "^5.0.0"
   },
   "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild"
-    ],
     "peerDependencyRules": {
       "ignoreMissing": [
         "@microsoft/api-extractor"
