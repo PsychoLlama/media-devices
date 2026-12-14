@@ -7,4 +7,6 @@ export { OperationType } from './device-manager';
 export type { DeviceInfo } from './enumerate-devices';
 export type { DeviceChange } from './device-manager';
 
-export default new DeviceManager();
+const deviceManager: DeviceManager = new DeviceManager();
+
+export default deviceManager;

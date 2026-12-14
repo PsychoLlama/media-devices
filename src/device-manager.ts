@@ -39,7 +39,9 @@ export default class DeviceManager {
    * configurable through constraints.
    * See: https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia
    */
-  getUserMedia = async (constraints: MediaStreamConstraints) => {
+  getUserMedia = async (
+    constraints: MediaStreamConstraints
+  ): Promise<MediaStream> => {
     const stream = await getUserMedia(constraints);
 
     // The browser considers us trusted after the first approved GUM query and

@@ -1,6 +1,6 @@
-import { defineConfig, configDefaults } from 'vitest/config';
+import { configDefaults, type ViteUserConfig } from 'vitest/config';
 
-export default defineConfig({
+const config: ViteUserConfig = {
   test: {
     globals: true,
     environment: 'jsdom',
@@ -10,4 +10,6 @@ export default defineConfig({
     },
     exclude: [...configDefaults.exclude, '.direnv/**'],
   },
-});
+};
+
+export default config;
