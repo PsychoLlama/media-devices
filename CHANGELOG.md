@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 - Merges to `main` automatically publish an `@rc` release.
 
+### Removed
+
+- The UMD build is no longer included. LTS Node can `require(...)` ES modules transparently. Jest is an outlier and [requires config](https://jestjs.io/docs/ecmascript-modules).
+
 ## [0.5.0] - 2024-04-28
 
 ### Changed

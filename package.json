@@ -7,8 +7,7 @@
   "repository": "github:PsychoLlama/media-devices",
   "homepage": "https://github.com/PsychoLlama/media-devices#readme",
   "type": "module",
-  "module": "./dist/media-devices.js",
-  "main": "./dist/media-devices.umd.cjs",
+  "main": "./dist/media-devices.js",
   "types": "./dist/index.d.ts",
   "publishConfig": {
     "access": "public"
@@ -16,8 +15,7 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "require": "./dist/media-devices.umd.cjs",
-      "import": "./dist/media-devices.js"
+      "default": "./dist/media-devices.js"
     }
   },
   "files": [

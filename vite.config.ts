@@ -1,5 +1,4 @@
 import { defineConfig } from 'vite';
-import * as path from 'path';
 import dts from 'vite-plugin-dts';
 
 export default defineConfig({
@@ -10,14 +9,8 @@ export default defineConfig({
   ],
   build: {
     lib: {
-      entry: path.join(import.meta.dirname, './src/index.ts'),
-      name: 'media-devices',
-      fileName: 'media-devices',
-    },
-    rolldownOptions: {
-      output: {
-        exports: 'named',
-      },
+      entry: { 'media-devices': './src/index.ts' },
+      formats: ['es'],
     },
   },
 });
