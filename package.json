@@ -46,7 +46,7 @@
     "@eslint/js": "^10.0.0",
     "@types/node": "^26.0.0",
     "@typescript-eslint/parser": "8.76.0",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "eslint": "10.17.0",
     "jsdom": "^31.0.0",
     "keep-a-changelog": "^3.0.0",
